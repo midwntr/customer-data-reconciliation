@@ -1,0 +1,7 @@
+customer_id,company_name,email,domain,phone,segment,owner,updated_at
+CRM-001,Acme Corp,ops@acme.com,acme.com,+1-415-555-0101,Enterprise,Priya,2025-04-01
+CRM-002,"Beta Labs, Inc.",hello@betalabs.io,betalabs.io,+1-415-555-0102,Mid-Market,Arjun,2025-04-02
+CRM-003,Gamma Systems Pvt Ltd,contact@gammasys.in,gammasys.in,+91-80-5555-0103,Enterprise,Neha,2025-04-03
+CRM-004,Delta Analytics,team@delta.ai,delta.ai,,Startup,Ravi,2025-04-04
+CRM-005,Epsilon Works,hi@epsilonworks.com,epsilonworks.com,+1-212-555-0105,Mid-Market,Maya,2025-04-05
+CRM-006,Northwind Traders,info@northwind.com,northwind.com,+1-206-555-0106,Enterprise,Omar,2025-04-06

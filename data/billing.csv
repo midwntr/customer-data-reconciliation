@@ -1,0 +1,7 @@
+account_id,account_name,billing_email,website,plan,mrr,status,updated_at
+BIL-001,Acme Corporation,billing@acme.com,https://www.acme.com,Enterprise,12000,active,2025-04-06
+BIL-002,Beta Labs,accounts@betalabs.io,betalabs.io,Growth,4500,active,2025-04-07
+BIL-003,Gamma Systems,ap@gammasys.in,www.gammasys.in,Enterprise,9000,past_due,2025-04-08
+BIL-004,Delta Analytics Inc,finance@delta.ai,delta.ai,Starter,1200,active,2025-04-09
+BIL-005,Zeta Cloud,billing@zetacloud.com,zetacloud.com,Growth,3000,active,2025-04-10
+BIL-006,Northwind Logistics,ap@northwind.com,northwind.com,Enterprise,7500,active,2025-04-11
